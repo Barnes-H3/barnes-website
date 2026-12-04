@@ -1,4 +1,4 @@
-name: Build and deploy hareline
+name: Build and deploy website
 
 on:
   push:
